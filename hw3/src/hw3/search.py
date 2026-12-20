@@ -55,6 +55,18 @@ def evaluate(
     return record
 
 
+def compare_graphs(client: QdrantClient, vectors: np.ndarray, truth: np.ndarray) -> None:
+    """Search the denser graph of ``clip_default`` with the ef that ``single_unnamed`` uses.
+
+    By default ef equals ef_construct, so the main runs differ in both the graph and ef.
+    """
+    ef = hnsw_params(client, SINGLE, None)["ef_construct"]
+    write_jsonl(
+        RESULTS_DIR / f"clip_default_ef_search_{ef}_results.jsonl",
+        [evaluate(client, "clip_default", vectors, truth, ef)],
+    )
+
+
 def main() -> None:
     client = connect()
     vectors = load_vectors()
@@ -75,6 +87,7 @@ def main() -> None:
         RESULTS_DIR / f"{fastest}_ef_search_{ef}_results.jsonl",
         [evaluate(client, fastest, vectors, truth, ef)],
     )
+    compare_graphs(client, vectors, truth)
 
 
 if __name__ == "__main__":
