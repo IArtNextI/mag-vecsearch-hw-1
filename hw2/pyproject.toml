@@ -1,0 +1,35 @@
+[project]
+name = "hw2"
+version = "0.1.0"
+description = "Vector search course, homework 2: Annoy, IVFPQ and HNSW benchmarks"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "annoy>=1.17.3",
+    "faiss-cpu>=1.10",
+    "matplotlib>=3.9",
+    "numpy>=2.1",
+    "tqdm>=4.66",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.0",
+    "pytest>=8.3",
+    "ruff==0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<1.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "ANN", "RUF", "NPY", "PL"]
+ignore = ["PLR2004", "PLR0913", "PLR0917"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
