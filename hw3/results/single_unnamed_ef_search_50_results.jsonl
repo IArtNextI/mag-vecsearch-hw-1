@@ -1,0 +1,1 @@
+{"m": 16, "ef_construct": 100, "ef": 50, "Precision@1": 0.98879, "Precision@3": 0.98845, "Precision@5": 0.988032, "Precision@10": 0.9868, "total_search_time": 574.8023004448924, "QPS": 173.97285975125848}

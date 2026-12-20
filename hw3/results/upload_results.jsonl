@@ -1,0 +1,10 @@
+{"collection": "single_unnamed", "method": "upsert", "batch_size": 64, "parallel": 1, "upload_time": 117.63920723699994}
+{"collection": "single_unnamed", "method": "upsert", "batch_size": 256, "parallel": 1, "upload_time": 82.30975845000012}
+{"collection": "single_unnamed", "method": "upsert", "batch_size": 1024, "parallel": 1, "upload_time": 71.11879333199977}
+{"collection": "multiple_named", "method": "upsert", "batch_size": 256, "parallel": 1, "upload_time": 140.55216601199982}
+{"collection": "single_unnamed", "method": "upload_points", "batch_size": 256, "parallel": 1, "upload_time": 81.30638937100002}
+{"collection": "single_unnamed", "method": "upload_points", "batch_size": 256, "parallel": 2, "upload_time": 50.91423040200016}
+{"collection": "single_unnamed", "method": "upload_points", "batch_size": 256, "parallel": 4, "upload_time": 33.85729278300005}
+{"collection": "multiple_named", "method": "upload_collection", "batch_size": 256, "parallel": 1, "upload_time": 108.89776393500006}
+{"collection": "multiple_named", "method": "upload_collection", "batch_size": 256, "parallel": 2, "upload_time": 69.90485082399982}
+{"collection": "multiple_named", "method": "upload_collection", "batch_size": 256, "parallel": 4, "upload_time": 51.38994764200015}
