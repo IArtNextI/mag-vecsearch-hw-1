@@ -1,0 +1,4 @@
+{"method": "bm25_payload", "upload_time": 0.42529275100014274, "index_time": 1.4577237589996912, "total_time": 1.883016509999834}
+{"method": "bm25", "model": "Qdrant/bm25", "encode_time": 1.057885346999683, "upload_time": 0.6535673160001352, "total_time": 1.7114526629998181, "nonzero_per_document": 88.9488713100521}
+{"method": "splade", "model": "prithivida/Splade_PP_en_v1", "encode_time": 66.69634759500013, "upload_time": 1.0552710100000695, "total_time": 67.7516186050002, "nonzero_per_document": 208.77021030291337}
+{"method": "opensearch", "model": "opensearch-project/opensearch-neural-sparse-encoding-doc-v3-gte", "encode_time": 75.89246288499999, "upload_time": 1.4131921230000444, "total_time": 77.30565500800003, "nonzero_per_document": 253.72988616631295}
