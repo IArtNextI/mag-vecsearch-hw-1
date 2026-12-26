@@ -1,0 +1,12 @@
+{"method": "dense", "MRR@10": 0.5982037037037036, "total_search_time": 4.615373208003348, "QPS": 65.00016065434993}
+{"method": "bm25_payload", "MRR@10": 0.6390158730158729, "total_search_time": 0.4454275780044554, "QPS": 673.5101615037388}
+{"method": "rrf", "k": 1, "MRR@10": 0.6699219576719576, "total_search_time": 5.463597426002707, "QPS": 54.90887717536079}
+{"method": "rrf", "k": 2, "MRR@10": 0.6655608465608465, "total_search_time": 5.9331039490002695, "QPS": 50.563752561684026}
+{"method": "rrf", "k": 5, "MRR@10": 0.6735211640211638, "total_search_time": 6.073390075001043, "QPS": 49.3958063446054}
+{"method": "rrf", "k": 10, "MRR@10": 0.6733624338624338, "total_search_time": 4.7243102950010325, "QPS": 63.501332737911206}
+{"method": "rrf", "k": 20, "MRR@10": 0.6667195767195765, "total_search_time": 5.9037500029949115, "QPS": 50.815159830245705}
+{"method": "rrf", "k": 60, "MRR@10": 0.6646362433862432, "total_search_time": 6.038933717000873, "QPS": 49.67764411048869}
+{"method": "rrf", "k": 100, "MRR@10": 0.6636600529100527, "total_search_time": 5.809282135998274, "QPS": 51.64149252469517}
+{"method": "dbsf", "MRR@10": 0.683042328042328, "total_search_time": 4.665926128998308, "QPS": 64.29591718898574}
+{"method": "colbert", "model": "answerdotai/answerai-colbert-small-v1", "MRR@10": 0.7101732804232805, "total_search_time": 12.992320637994908, "QPS": 23.09056313794136}
+{"method": "cross_encoder", "model": "Xenova/ms-marco-MiniLM-L-6-v2", "MRR@10": 0.6460462962962962, "total_search_time": 119.22116548800386, "QPS": 2.5163317165372474}

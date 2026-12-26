@@ -6,17 +6,17 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "datasets>=4.0",
-    "fastembed>=0.9",
     "numpy>=2.1",
     "qdrant-client>=1.20,<1.21",
     "tqdm>=4.66",
 ]
 
 [project.optional-dependencies]
-# Models of section 4 are not available in FastEmbed.
-competition = [
-    "sentence-transformers>=5.0",
-    "torch>=2.8",
+# Exactly one of them is needed: both packages install the same `fastembed` module.
+cpu = ["fastembed>=0.10"]
+gpu = [
+    "fastembed-gpu>=0.10",
+    "onnxruntime-gpu[cuda,cudnn]>=1.32",
 ]
 
 [dependency-groups]
@@ -29,6 +29,9 @@ dev = [
 [build-system]
 requires = ["uv_build>=0.9,<1.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "gpu" }]]
 
 [tool.ruff]
 line-length = 100

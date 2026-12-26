@@ -1,0 +1,2 @@
+{"method": "dense", "model": "sentence-transformers/all-MiniLM-L6-v2", "encode_time": 4.377843383999789, "upload_time": 0.810061940000196, "total_time": 5.187905323999985}
+{"method": "colbert", "model": "answerdotai/answerai-colbert-small-v1", "total_time": 40.72361852500035}
